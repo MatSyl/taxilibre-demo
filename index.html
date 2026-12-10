@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>TaxiLibre — Trouvez un taxi disponible à Calais (démo)</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="container top-inner">
+    <a class="logo" href="index.html">Taxi<span>Libre</span><span class="demo-badge">Démo POC</span></a>
+    <nav class="main">
+      <a href="index.html">Réserver un taxi</a>
+      <a href="taxi.html">Espace taxi</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="container">
+    <h1>Un taxi disponible maintenant, près de chez vous à Calais</h1>
+    <p>Consultez les disponibilités en temps réel des taxis indépendants du secteur de Calais, réservez en quelques clics et suivez votre demande. Consultation gratuite, sans inscription.</p>
+    <div class="search">
+      <div class="field">
+        <label for="ville">Ville ou adresse</label>
+        <input id="ville" type="text" value="Calais" readonly>
+      </div>
+      <div class="field">
+        <label for="date">Date</label>
+        <input id="date" type="date" value="2025-06-16">
+      </div>
+      <div class="field">
+        <label for="heure">Heure souhaitée</label>
+        <input id="heure" type="time" value="14:30">
+      </div>
+      <div class="field" style="justify-content:flex-end">
+        <a class="btn" href="#resultats">Rechercher</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="block" id="resultats">
+  <div class="container">
+    <h2 class="section-title">5 taxis trouvés autour de Calais</h2>
+    <p class="sub">Disponibilités mises à jour en temps réel. Sélectionnez un taxi pour envoyer votre demande de course.</p>
+    <div class="cards">
+
+      <div class="card">
+        <div class="taxi-head">
+          <div class="avatar">RM</div>
+          <div>
+            <div class="taxi-name">Roxanne Martin</div>
+            <div class="taxi-meta">Taxi indépendante — Calais centre</div>
+            <div class="stars">★★★★★ 4,8 (126 avis)</div>
+          </div>
+        </div>
+        <span class="badge ok">Disponible maintenant</span>
+        <div class="taxi-info">
+          <span>🚗 Peugeot 508 — plaque AB-123-CD</span>
+          <span>📍 Zone : Calais centre, gare, port</span>
+          <span>💶 Tarif estimé : 2,50 € / km</span>
+        </div>
+        <details class="book">
+          <summary><span class="btn">Réserver Roxanne</span></summary>
+          <div class="book-form">
+            <label for="c1-nom">Votre nom</label>
+            <input id="c1-nom" type="text" placeholder="Marie Dupont">
+            <label for="c1-tel">Votre téléphone</label>
+            <input id="c1-tel" type="tel" placeholder="06 12 34 56 78">
+            <label for="c1-dep">Adresse de départ</label>
+            <input id="c1-dep" type="text" placeholder="12 rue de la Gare, Calais">
+            <label for="c1-arr">Adresse d'arrivée</label>
+            <input id="c1-arr" type="text" placeholder="Mairie de Calais">
+            <a class="btn" href="#merci">Envoyer la demande</a>
+          </div>
+        </details>
+      </div>
+
+      <div class="card">
+        <div class="taxi-head">
+          <div class="avatar">CD</div>
+          <div>
+            <div class="taxi-name">Christopher Dubois</div>
+            <div class="taxi-meta">Taxi indépendant — Calais, Coquelles</div>
+            <div class="stars">★★★★★ 4,9 (98 avis)</div>
+          </div>
+        </div>
+        <span class="badge ok">Disponible maintenant</span>
+        <div class="taxi-info">
+          <span>🚗 Tesla Model 3 — plaque EF-456-GH</span>
+          <span>📍 Zone : Calais, Coquelles, aéroport</span>
+          <span>💶 Tarif estimé : 2,80 € / km</span>
+        </div>
+        <details class="book">
+          <summary><span class="btn">Réserver Christopher</span></summary>
+          <div class="book-form">
+            <label for="c2-nom">Votre nom</label>
+            <input id="c2-nom" type="text" placeholder="Marie Dupont">
+            <label for="c2-tel">Votre téléphone</label>
+            <input id="c2-tel" type="tel" placeholder="06 12 34 56 78">
+            <label for="c2-dep">Adresse de départ</label>
+            <input id="c2-dep" type="text" placeholder="Gare Calais-Fréthun">
+            <label for="c2-arr">Adresse d'arrivée</label>
+            <input id="c2-arr" type="text" placeholder="Centre commercial Cité Europe">
+            <a class="btn" href="#merci">Envoyer la demande</a>
+          </div>
+        </details>
+      </div>
+
+      <div class="card">
+        <div class="taxi-head">
+          <div class="avatar">KB</div>
+          <div>
+            <div class="taxi-name">Karim Benali</div>
+            <div class="taxi-meta">Taxi indépendant — Port de Calais</div>
+            <div class="stars">★★★★☆ 4,6 (74 avis)</div>
+          </div>
+        </div>
+        <span class="badge busy">Occupé — dispo à 15h10</span>
+        <div class="taxi-info">
+          <span>🚗 Mercedes Classe E — plaque IJ-789-KL</span>
+          <span>📍 Zone : port, ferry, centre-ville</span>
+          <span>💶 Tarif estimé : 3,00 € / km</span>
+        </div>
+        <details class="book">
+          <summary><span class="btn ghost">Pré-réserver Karim</span></summary>
+          <div class="book-form">
+            <label for="c3-nom">Votre nom</label>
+            <input id="c3-nom" type="text" placeholder="Marie Dupont">
+            <label for="c3-tel">Votre téléphone</label>
+            <input id="c3-tel" type="tel" placeholder="06 12 34 56 78">
+            <label for="c3-dep">Adresse de départ</label>
+            <input id="c3-dep" type="text" placeholder="Terminal ferry, Calais">
+            <label for="c3-arr">Adresse d'arrivée</label>
+            <input id="c3-arr" type="text" placeholder="Hôpital de Calais">
+            <a class="btn" href="#merci">Envoyer la demande</a>
+          </div>
+        </details>
+      </div>
+
+      <div class="card">
+        <div class="taxi-head">
+          <div class="avatar">SL</div>
+          <div>
+            <div class="taxi-name">Sophie Lambert</div>
+            <div class="taxi-meta">Taxi indépendante — Saint-Pierre</div>
+            <div class="stars">★★★★★ 4,7 (61 avis)</div>
+          </div>
+        </div>
+        <span class="badge ok">Disponible maintenant</span>
+        <div class="taxi-info">
+          <span>🚗 Renault Zoé (100 % électrique) — plaque MN-012-OP</span>
+          <span>📍 Zone : Saint-Pierre, Sangatte</span>
+          <span>💶 Tarif estimé : 2,20 € / km</span>
+        </div>
+        <details class="book">
+          <summary><span class="btn">Réserver Sophie</span></summary>
+          <div class="book-form">
+            <label for="c4-nom">Votre nom</label>
+            <input id="c4-nom" type="text" placeholder="Marie Dupont">
+            <label for="c4-tel">Votre téléphone</label>
+            <input id="c4-tel" type="tel" placeholder="06 12 34 56 78">
+            <label for="c4-dep">Adresse de départ</label>
+            <input id="c4-dep" type="text" placeholder="Place d'Armes, Calais">
+            <label for="c4-arr">Adresse d'arrivée</label>
+            <input id="c4-arr" type="text" placeholder="Gare de Calais Ville">
+            <a class="btn" href="#merci">Envoyer la demande</a>
+          </div>
+        </details>
+      </div>
+
+      <div class="card">
+        <div class="taxi-head">
+          <div class="avatar">MD</div>
+          <div>
+            <div class="taxi-name">Marc Dewaele</div>
+            <div class="taxi-meta">Taxi indépendant — Blériot-Plage</div>
+            <div class="stars">★★★★☆ 4,5 (47 avis)</div>
+          </div>
+        </div>
+        <span class="badge busy">Occupé — dispo à 16h00</span>
+        <div class="taxi-info">
+          <span>🚗 Toyota Prius — plaque QR-345-ST</span>
+          <span>📍 Zone : Blériot-Plage, Sangatte, Wissant</span>
+          <span>💶 Tarif estimé : 2,40 € / km</span>
+        </div>
+        <details class="book">
+          <summary><span class="btn ghost">Pré-réserver Marc</span></summary>
+          <div class="book-form">
+            <label for="c5-nom">Votre nom</label>
+            <input id="c5-nom" type="text" placeholder="Marie Dupont">
+            <label for="c5-tel">Votre téléphone</label>
+            <input id="c5-tel" type="tel" placeholder="06 12 34 56 78">
+            <label for="c5-dep">Adresse de départ</label>
+            <input id="c5-dep" type="text" placeholder="Aéroport Calais-Marck">
+            <label for="c5-arr">Adresse d'arrivée</label>
+            <input id="c5-arr" type="text" placeholder="Hôtel de ville de Calais">
+            <a class="btn" href="#merci">Envoyer la demande</a>
+          </div>
+        </details>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="block" style="padding-top:0">
+  <div class="container">
+    <h2 class="section-title">Comment ça marche ?</h2>
+    <p class="sub">La consultation est gratuite pour les clients. Les taxis, eux, s'abonnent pour recevoir les demandes.</p>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h3>Vous cherchez un taxi</h3>
+        <p>Vous voyez en temps réel quels taxis sont disponibles autour de Calais, avec leur véhicule et leurs avis.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h3>Vous envoyez votre demande</h3>
+        <p>Le taxi reçoit instantanément une notification (SMS + e-mail) avec le trajet demandé. Consultation gratuite.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h3>Le taxi accepte et vous contacte</h3>
+        <p>Dès que le taxi accepte la course, il accède à vos coordonnées et vous rappelle pour confirmer.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" style="padding-top:0">
+  <div class="container">
+    <div class="cta-band">
+      <h2>Vous êtes taxi sur Calais et vous manquez de courses ?</h2>
+      <p>Rejoignez la plateforme, soyez visible des clients et recevez les demandes de transport en temps réel.</p>
+      <a class="btn" href="taxi.html">Voir l'espace taxi (démo)</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    TaxiLibre — POC de démonstration. Données fictives. Aucune réservation réelle n'est enregistrée.<br>
+    <a href="taxi.html">Espace taxi</a>
+  </div>
+</footer>
+
+<div class="modal" id="merci">
+  <div class="modal-box">
+    <a class="close-x" href="#">×</a>
+    <h3>Demande envoyée au taxi ✅</h3>
+    <p>Le taxi a reçu une notification (SMS + e-mail) avec votre trajet. S'il accepte la course, il débloque vos coordonnées et vous contacte pour confirmer. Merci d'avoir choisi TaxiLibre !</p>
+    <a class="btn" href="#">Fermer</a>
+  </div>
+</div>
+
+</body>
+</html>
