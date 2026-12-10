@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>TaxiLibre — Espace taxi (démo)</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<input class="state" type="radio" name="taxi" id="t-rox" checked>
+<input class="state" type="radio" name="taxi" id="t-chris">
+<input class="state" type="radio" name="taxi" id="t-karim">
+<input class="state" type="radio" name="onglet" id="o-demandes" checked>
+<input class="state" type="radio" name="onglet" id="o-agenda">
+<input class="state" type="radio" name="onglet" id="o-dispo">
+<input class="state" type="radio" name="onglet" id="o-notifs">
+<input class="state" type="radio" name="onglet" id="o-abo">
+<input class="state" type="checkbox" id="dispo-rox" checked>
+<input class="state" type="checkbox" id="dispo-chris" checked>
+<input class="state" type="checkbox" id="dispo-karim">
+<input class="state" type="checkbox" id="abo">
+
+<header class="top">
+  <div class="container top-inner">
+    <a class="logo" href="index.html">Taxi<span>Libre</span><span class="demo-badge">Démo POC</span></a>
+    <nav class="main">
+      <a href="index.html">Réserver un taxi</a>
+      <a href="taxi.html">Espace taxi</a>
+    </nav>
+  </div>
+</header>
+
+<div class="app">
+  <div class="container">
+
+    <div class="taxi-switcher">
+      <span style="align-self:center;font-weight:600;font-size:.9rem;color:var(--muted)">Se connecter en tant que :</span>
+      <label for="t-rox">Roxanne Martin</label>
+      <label for="t-chris">Christopher Dubois</label>
+      <label for="t-karim">Karim Benali</label>
+    </div>
+
+    <div class="dash dash-rox">
+      <div class="dash-head">
+        <h1>Tableau de bord — Roxanne Martin</h1>
+        <span class="badge ok st-libre">Disponible</span>
+        <span class="badge busy st-occupe">Occupé</span>
+        <span class="badge abo-status">✓ Abonnement actif</span>
+      </div>
+      <p class="sub" style="margin-bottom:0">Peugeot 508 · AB-123-CD · Calais centre</p>
+
+      <div class="stats">
+        <div class="stat"><div class="val">4</div><div class="lbl">Courses aujourd'hui</div></div>
+        <div class="stat"><div class="val">1 240 €</div><div class="lbl">Revenus du mois</div></div>
+        <div class="stat"><div class="val">4,8 / 5</div><div class="lbl">Note moyenne</div></div>
+        <div class="stat"><div class="val">3</div><div class="lbl">Demandes en attente</div></div>
+      </div>
+
+      <nav class="tabs">
+        <label for="o-demandes">Demandes de courses</label>
+        <label for="o-agenda">Agenda synchronisé</label>
+        <label for="o-dispo">Disponibilités</label>
+        <label for="o-notifs">Notifications</label>
+        <label for="o-abo">Abonnement</label>
+      </nav>
+
+      <section class="panel panel-demandes">
+        <div class="req">
+          <div class="req-top">
+            <div>
+              <div class="req-route">Gare Calais-Fréthun → Mairie de Calais</div>
+              <div class="req-meta">Aujourd'hui · 14:30 · estimé 12 € · client : M••• D.</div>
+            </div>
+            <span class="badge info">Nouvelle demande</span>
+          </div>
+          <div class="lock">🔒 Coordonnées du client verrouillées — activez l'abonnement TaxiLibre Pro pour les débloquer.</div>
+          <div class="coords">👤 Marie Dupont<br>📞 06 12 34 56 78<br>📍 Départ : 12 rue de la Gare, Calais</div>
+        </div>
+        <div class="req">
+          <div class="req-top">
+            <div>
+              <div class="req-route">Hôpital de Calais → Cité Europe</div>
+              <div class="req-meta">Aujourd'hui · 16:00 · estimé 15 € · client : T••• B.</div>
+            </div>
+          </div>
+          <div class="lock">🔒 Coordonnées du client verrouillées — activez l'abonnement TaxiLibre Pro pour les débloquer.</div>
+          <div class="coords">👤 Thomas Bernard<br>📞 06 98 76 54 32<br>📍 Départ : 80 boulevard de l'Hôpital, Calais</div>
+        </div>
+        <div class="req">
+          <div class="req-top">
+            <div>
+              <div class="req-route">Place d'Armes → Gare de Calais Ville</div>
+              <div class="req-meta">Aujourd'hui · 17:45 · estimé 8 € · client : S••• L.</div>
+            </div>
+          </div>
+          <div class="lock">🔒 Coordonnées du client verrouillées — activez l'abonnement TaxiLibre Pro pour les débloquer.</div>
+          <div class="coords">👤 Sarah Lefebvre<br>📞 07 11 22 33 44<br>📍 Départ : place d'Armes, Calais</div>
+        </div>
+      </section>
+
+      <section class="panel panel-agenda">
+        <div class="cal">
+          <div class="dow">Lun 16</div><div class="dow">Mar 17</div><div class="dow">Mer 18</div><div class="dow">Jeu 19</div><div class="dow">Ven 20</div><div class="dow">Sam 21</div><div class="dow">Dim 22</div>
+          <div class="day today"><span class="dnum">16</span><div class="ev">14:30 → Gare Fréthun</div><div class="ev alt">16:00 → Hôpital</div><div class="ev">17:45 → Place d'Armes</div></div>
+          <div class="day"><span class="dnum">17</span><div class="ev alt">09:00 → Ferry</div><div class="ev">15:30 → Cité Europe</div></div>
+          <div class="day"><span class="dnum">18</span><div class="ev">11:00 → Saint-Pierre</div></div>
+          <div class="day"><span class="dnum">19</span></div>
+          <div class="day"><span class="dnum">20</span><div class="ev alt">08:15 → Aéroport</div><div class="ev">18:00 → Gare Ville</div></div>
+          <div class="day"><span class="dnum">21</span><div class="ev">10:00 → Wissant</div></div>
+          <div class="day"><span class="dnum">22</span></div>
+        </div>
+        <p class="sync-note">🗓️ Synchronisé avec Google Calendar — dernière synchronisation il y a 2 min (démo simulée).</p>
+      </section>
+
+      <section class="panel panel-dispo">
+        <div class="dispo-row">
+          <label class="switch" for="dispo-rox"></label>
+          <div>
+            <strong>Je suis disponible</strong>
+            <div class="sync-note" style="margin-top:2px">Votre statut est visible en temps réel côté client. Dernière mise à jour il y a 30 s.</div>
+          </div>
+        </div>
+        <p class="sync-note">Les clients voient « Disponible maintenant » sur votre fiche tant que l'interrupteur est activé.</p>
+      </section>
+
+      <section class="panel panel-notifs">
+        <div class="notif"><span class="dot"></span><div class="body">Nouvelle demande de course : Gare Calais-Fréthun → Mairie de Calais, 14:30.<time>il y a 5 min · SMS + e-mail envoyés</time></div></div>
+        <div class="notif"><span class="dot"></span><div class="body">Course confirmée par le client : Hôpital de Calais → Cité Europe, 16:00.<time>il y a 1 h · notification push</time></div></div>
+        <div class="notif"><span class="dot" style="background:var(--accent)"></span><div class="body">Synchronisation de votre agenda terminée : 6 courses importées.<time>il y a 2 h · e-mail récapitulatif</time></div></div>
+      </section>
+
+      <section class="panel panel-abo">
+        <div class="plan">
+          <h3>TaxiLibre Pro</h3>
+          <div class="price">29 €</div>
+          <div class="per">par mois, sans engagement — démo, aucun paiement réel</div>
+          <ul>
+            <li>Demandes de courses en temps réel</li>
+            <li>Coordonnées des clients débloquées</li>
+            <li>Synchronisation de votre agenda</li>
+            <li>Notifications SMS, e-mail et push</li>
+            <li>Profil visible par tous les clients</li>
+          </ul>
+          <label class="btn" for="abo">Activer mon abonnement (démo)</label>
+          <div class="demo-note">Cliquez pour simuler l'activation — les coordonnées des clients se débloquent aussitôt.</div>
+        </div>
+      </section>
+    </div>
+
+    <div class="dash dash-chris">
+      <div class="dash-head">
+        <h1>Tableau de bord — Christopher Dubois</h1>
+        <span class="badge ok st-libre">Disponible</span>
+        <span class="badge busy st-occupe">Occupé</span>
+        <span class="badge abo-status">✓ Abonnement actif</span>
+      </div>
+      <p class="sub" style="margin-bottom:0">Tesla Model 3 · EF-456-GH · Calais, Coquelles</p>
+
+      <div class="stats">
+        <div class="stat"><div class="val">6</div><div class="lbl">Courses aujourd'hui</div></div>
+        <div class="stat"><div class="val">1 870 €</div><div class="lbl">Revenus du mois</div></div>
+        <div class="stat"><div class="val">4,9 / 5</div><div class="lbl">Note moyenne</div></div>
+        <div class="stat"><div class="val">2</div><div class="lbl">Demandes en attente</div></div>
+      </div>
+
+      <nav class="tabs">
+        <label for="o-demandes">Demandes de courses</label>
+        <label for="o-agenda">Agenda synchronisé</label>
+        <label for="o-dispo">Disponibilités</label>
+        <label for="o-notifs">Notifications</label>
+        <label for="o-abo">Abonnement</label>
+      </nav>
+
+      <section class="panel panel-demandes">
+        <div class="req">
+          <div class="req-top">
+            <div>
+              <div class="req-route">Gare Calais-Fréthun → Centre commercial Cité Europe</div>
+              <div class="req-meta">Aujourd'hui · 15:00 · estimé 18 € · client : M••• D.</div>
+            </div>
+            <span class="badge info">Nouvelle demande</span>
+          </div>
+          <div class="lock">🔒 Coordonnées du client verrouillées — activez l'abonnement TaxiLibre Pro pour les débloquer.</div>
+          <div class="coords">👤 Marie Dupont<br>📞 06 12 34 56 78<br>📍 Départ : gare Calais-Fréthun, hall départs</div>
+        </div>
+        <div class="req">
+          <div class="req-top">
+            <div>
+              <div class="req-route">Aéroport Calais-Marck → Hôtel de ville</div>
+              <div class="req-meta">Demain · 08:15 · estimé 22 € · client : P••• M.</div>
+            </div>
+          </div>
+          <div class="lock">🔒 Coordonnées du client verrouillées — activez l'abonnement TaxiLibre Pro pour les débloquer.</div>
+          <div class="coords">👤 Pierre Morel<br>📞 06 55 44 33 22<br>📍 Départ : aéroport Calais-Marck, terminal 1</div>
+        </div>
+      </section>
+
+      <section class="panel panel-agenda">
+        <div class="cal">
+          <div class="dow">Lun 16</div><div class="dow">Mar 17</div><div class="dow">Mer 18</div><div class="dow">Jeu 19</div><div class="dow">Ven 20</div><div class="dow">Sam 21</div><div class="dow">Dim 22</div>
+          <div class="day today"><span class="dnum">16</span><div class="ev">15:00 → Gare Fréthun</div><div class="ev alt">19:30 → Coquelles</div></div>
+          <div class="day"><span class="dnum">17</span><div class="ev alt">08:15 → Aéroport</div><div class="ev">12:00 → Ferry</div></div>
+          <div class="day"><span class="dnum">18</span><div class="ev">14:00 → Calais centre</div></div>
+          <div class="day"><span class="dnum">19</span></div>
+          <div class="day"><span class="dnum">20</span><div class="ev alt">10:30 → Sangatte</div></div>
+          <div class="day"><span class="dnum">21</span><div class="ev">16:45 → Gare Ville</div></div>
+          <div class="day"><span class="dnum">22</span></div>
+        </div>
+        <p class="sync-note">🗓️ Synchronisé avec Outlook Calendar — dernière synchronisation il y a 4 min (démo simulée).</p>
+      </section>
+
+      <section class="panel panel-dispo">
+        <div class="dispo-row">
+          <label class="switch" for="dispo-chris"></label>
+          <div>
+            <strong>Je suis disponible</strong>
+            <div class="sync-note" style="margin-top:2px">Votre statut est visible en temps réel côté client. Dernière mise à jour il y a 1 min.</div>
+          </div>
+        </div>
+        <p class="sync-note">Les clients voient « Disponible maintenant » sur votre fiche tant que l'interrupteur est activé.</p>
+      </section>
+
+      <section class="panel panel-notifs">
+        <div class="notif"><span class="dot"></span><div class="body">Nouvelle demande de course : Gare Calais-Fréthun → Cité Europe, 15:00.<time>il y a 2 min · SMS + e-mail envoyés</time></div></div>
+        <div class="notif"><span class="dot" style="background:var(--accent)"></span><div class="body">Rappel : course demain 08:15, Aéroport Calais-Marck.<time>il y a 45 min · notification push</time></div></div>
+      </section>
+
+      <section class="panel panel-abo">
+        <div class="plan">
+          <h3>TaxiLibre Pro</h3>
+          <div class="price">29 €</div>
+          <div class="per">par mois, sans engagement — démo, aucun paiement réel</div>
+          <ul>
+            <li>Demandes de courses en temps réel</li>
+            <li>Coordonnées des clients débloquées</li>
+            <li>Synchronisation de votre agenda</li>
+            <li>Notifications SMS, e-mail et push</li>
+            <li>Profil visible par tous les clients</li>
+          </ul>
+          <label class="btn" for="abo">Activer mon abonnement (démo)</label>
+          <div class="demo-note">Cliquez pour simuler l'activation — les coordonnées des clients se débloquent aussitôt.</div>
+        </div>
+      </section>
+    </div>
+
+    <div class="dash dash-karim">
+      <div class="dash-head">
+        <h1>Tableau de bord — Karim Benali</h1>
+        <span class="badge ok st-libre">Disponible</span>
+        <span class="badge busy st-occupe">Occupé</span>
+        <span class="badge abo-status">✓ Abonnement actif</span>
+      </div>
+      <p class="sub" style="margin-bottom:0">Mercedes Classe E · IJ-789-KL · Port de Calais</p>
+
+      <div class="stats">
+        <div class="stat"><div class="val">3</div><div class="lbl">Courses aujourd'hui</div></div>
+        <div class="stat"><div class="val">980 €</div><div class="lbl">Revenus du mois</div></div>
+        <div class="stat"><div class="val">4,6 / 5</div><div class="lbl">Note moyenne</div></div>
+        <div class="stat"><div class="val">1</div><div class="lbl">Demande en attente</div></div>
+      </div>
+
+      <nav class="tabs">
+        <label for="o-demandes">Demandes de courses</label>
+        <label for="o-agenda">Agenda synchronisé</label>
+        <label for="o-dispo">Disponibilités</label>
+        <label for="o-notifs">Notifications</label>
+        <label for="o-abo">Abonnement</label>
+      </nav>
+
+      <section class="panel panel-demandes">
+        <div class="req">
+          <div class="req-top">
+            <div>
+              <div class="req-route">Terminal ferry → Hôpital de Calais</div>
+              <div class="req-meta">Aujourd'hui · 15:10 · estimé 14 € · client : L••• P.</div>
+            </div>
+            <span class="badge info">Nouvelle demande</span>
+          </div>
+          <div class="lock">🔒 Coordonnées du client verrouillées — activez l'abonnement TaxiLibre Pro pour les débloquer.</div>
+          <div class="coords">👤 Laura Petit<br>📞 06 33 22 11 00<br>📍 Départ : terminal ferry, porte 4, Calais</div>
+        </div>
+      </section>
+
+      <section class="panel panel-agenda">
+        <div class="cal">
+          <div class="dow">Lun 16</div><div class="dow">Mar 17</div><div class="dow">Mer 18</div><div class="dow">Jeu 19</div><div class="dow">Ven 20</div><div class="dow">Sam 21</div><div class="dow">Dim 22</div>
+          <div class="day today"><span class="dnum">16</span><div class="ev alt">15:10 → Terminal ferry</div><div class="ev">18:30 → Calais centre</div></div>
+          <div class="day"><span class="dnum">17</span><div class="ev">09:30 → Gare Ville</div></div>
+          <div class="day"><span class="dnum">18</span></div>
+          <div class="day"><span class="dnum">19</span><div class="ev alt">13:00 → Port</div></div>
+          <div class="day"><span class="dnum">20</span></div>
+          <div class="day"><span class="dnum">21</span><div class="ev">11:15 → Cité Europe</div></div>
+          <div class="day"><span class="dnum">22</span></div>
+        </div>
+        <p class="sync-note">🗓️ Synchronisé avec Google Calendar — dernière synchronisation il y a 1 min (démo simulée).</p>
+      </section>
+
+      <section class="panel panel-dispo">
+        <div class="dispo-row">
+          <label class="switch" for="dispo-karim"></label>
+          <div>
+            <strong>Je suis disponible</strong>
+            <div class="sync-note" style="margin-top:2px">Votre statut est visible en temps réel côté client. Actuellement : occupé jusqu'à 15h10.</div>
+          </div>
+        </div>
+        <p class="sync-note">Les clients voient « Disponible maintenant » sur votre fiche tant que l'interrupteur est activé.</p>
+      </section>
+
+      <section class="panel panel-notifs">
+        <div class="notif"><span class="dot"></span><div class="body">Nouvelle demande de course : Terminal ferry → Hôpital de Calais, 15:10.<time>il y a 8 min · SMS + e-mail envoyés</time></div></div>
+      </section>
+
+      <section class="panel panel-abo">
+        <div class="plan">
+          <h3>TaxiLibre Pro</h3>
+          <div class="price">29 €</div>
+          <div class="per">par mois, sans engagement — démo, aucun paiement réel</div>
+          <ul>
+            <li>Demandes de courses en temps réel</li>
+            <li>Coordonnées des clients débloquées</li>
+            <li>Synchronisation de votre agenda</li>
+            <li>Notifications SMS, e-mail et push</li>
+            <li>Profil visible par tous les clients</li>
+          </ul>
+          <label class="btn" for="abo">Activer mon abonnement (démo)</label>
+          <div class="demo-note">Cliquez pour simuler l'activation — les coordonnées des clients se débloquent aussitôt.</div>
+        </div>
+      </section>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    TaxiLibre — POC de démonstration. Données fictives. Aucune donnée réelle n'est traitée.
+  </div>
+</footer>
+
+</body>
+</html>
